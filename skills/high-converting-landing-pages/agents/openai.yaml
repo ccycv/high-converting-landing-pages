@@ -1,0 +1,4 @@
+interface:
+  display_name: "High-Converting Landing Pages"
+  short_description: "Design evidence-led landing pages that convert"
+  default_prompt: "Use $high-converting-landing-pages to plan and build a responsive, evidence-led landing page for this offer."
